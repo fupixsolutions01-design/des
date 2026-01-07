@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Fupix Solutions — Digital &amp; Technology Services</title>
+	<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+	<header class="site-header">
+		<div class="container header-inner">
+			<a class="brand" href="#">
+				<img src="assets/images/logo.png" alt="Fupix Solutions logo" class="logo" />
+				<span class="brand-text">
+					<strong>Fupix</strong> Solutions
+				</span>
+			</a>
+
+			<button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+
+			<nav class="site-nav" id="siteNav">
+				<ul>
+					<li><a href="#services">Services</a></li>
+					<li><a href="#about">About</a></li>
+					<li><a href="#work">Work</a></li>
+					<li><a href="#contact">Contact</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<main>
+		<section class="hero">
+			<div class="container hero-inner">
+				<div class="hero-copy">
+					<h1>Shaping the Future of Online Gaming Technology in the Philippines</h1>
+					<p>FUPIX Solutions Corporation aims to become the leading integrated technology company in the country’s entertainment and online gaming sector through expert IT solutions and innovation.</p>
+					<p class="hero-ctas">
+						<a class="btn primary" href="#contact">Get a Quote</a>
+						<a class="btn ghost" href="#work">Our Work</a>
+					</p>
+				</div>
+				<div class="hero-media">
+					<!-- placeholder illustration (edit or replace) -->
+					<img src="assets/images/logo.png" alt="Fupix illustration" />
+				</div>
+			</div>
+		</section>
+
+		<section id="services" class="section services">
+			<div class="container">
+				<h2>Services Overview</h2>
+				<p class="lede">We offer end-to-end services across product, engineering and cloud operations.</p>
+				<div class="grid grid-3">
+					<article class="card">
+						<h3>Product Design</h3>
+						<p>User research, UI/UX, prototyping and design systems that scale.</p>
+					</article>
+					<article class="card">
+						<h3>Web & Mobile</h3>
+						<p>Frontend, backend and native apps built with modern frameworks and APIs.</p>
+					</article>
+					<article class="card">
+						<h3>Cloud & DevOps</h3>
+						<p>Secure cloud architecture, CI/CD and 24/7 monitoring.</p>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section id="about" class="section about">
+			<div class="container">
+				<h2>About Fupix</h2>
+				<p>We are a team of engineers and designers focused on delivering measurable outcomes: faster time-to-market, lower operating costs, and delightful user experiences.</p>
+			</div>
+		</section>
+
+<section id="work" class="section work">
+	<div class="container">
+		<h2>Royal GrandPrix Derby Multi</h2>
+		<div class="grid grid-3">
+			<!-- Project cards become modal triggers -->
+			<button class="card small project-open" data-modal="modal-project-a" aria-haspopup="dialog" aria-controls="modal-project-a">
+				<div class="card-content">
+					<strong>Game Description</strong>
+					<p>Royal GrandPrix Derby Multi</p>
+				</div>
+			</button>
+
+			<button class="card small project-open" data-modal="modal-project-b" aria-haspopup="dialog" aria-controls="modal-project-b">
+				<div class="card-content">
+					<strong>Project B</strong>
+					<p>Mobile app — cross-platform play</p>
+				</div>
+			</button>
+
+			<button class="card small project-open" data-modal="modal-project-c" aria-haspopup="dialog" aria-controls="modal-project-c">
+				<div class="card-content">
+					<strong>Project C</strong>
+					<p>API & integrations — payments & reporting</p>
+				</div>
+			</button>
+		</div>
+	</div>
+</section>
+
+		<section id="contact" class="section contact">
+			<div class="container">
+				<h2>Contact</h2>
+				<p>Tell us about your project and timeline.</p>
+				<form id="contactForm" class="form">
+					<div class="form-row">
+						<input type="text" name="name" placeholder="Your name" required />
+						<input type="email" name="email" placeholder="Email" required />
+					</div>
+					<textarea name="message" placeholder="Short message" rows="5" required></textarea>
+					<button type="submit" class="btn primary">Send Message</button>
+					<p id="formMsg" class="form-msg" aria-live="polite"></p>
+				</form>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">
+			<p>© <span id="year"></span> Fupix Solutions — All rights reserved</p>
+		</div>
+	</footer>
+
+	<!-- Modals for projects (generated content + placeholder images) -->
+	<!-- modal A -->
+<div id="modal-project-a" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-a-title" tabindex="-1" hidden>
+	<div class="modal-overlay" data-modal-close></div>
+	<div class="modal-dialog" role="document">
+		<button class="modal-close" aria-label="Close project A" data-modal-close>×</button>
+		<h3 id="modal-project-a-title">Royal GrandPrix Derby Multi</h3>
+		<p class="muted">Gameplay features, system interfaces, and operational highlights</p>
+		<div class="modal-content-list">
+			<div class="section-item">
+				<img src="assets/images/des-1.png" alt="Horse selection screen" />
+				<div class="section-text">
+					<h4>MAIN PAGE</h4>
+					<ul>
+						<li><strong>1. User ID, Game ID, Date, Time</strong></li>
+						<li><strong>2. The Best Horse of Each Category</strong></li>
+						<p>Here are the first, second, and third recommended numbers for each item:</p>
+						<ul>
+							<li>ACCELERATION</li>
+							<li>RECENT FINISHES</li>
+							<li>JOCKEY RECORDS</li>
+							<li>MEAN INDEX</li>
+							<li>STAMINA</li>
+						</ul>
+						<li><strong>3. Track Information</strong></li>
+						<ul>
+							<li>Weather</li>
+							<li>Track State</li>
+							<li>Humidity</li>
+							<li>Menu Icon</li>
+							<li>BET Icon</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			<div class="section-item">
+				<img src="assets/images/des-2.png" alt="Menu icon screen" />
+				<div class="section-text">
+					<h4>MENU ICON</h4>
+					<ul>
+						<li><strong>1. RESULT ICON</strong></li>
+						<li><strong>2. INFO ICON</strong></li>
+						<li><strong>3. HELP ICON</strong></li>
+						<li><strong>4. BET ICON</strong></li>
+					</ul>
+				</div>
+			</div>
+			<div class="section-item">
+				<img src="assets/images/des-3.png" alt="Result menu screen" />
+				<div class="section-text">
+					<h4>RESULT MENU</h4>
+					<p>In the result menu, the game ID (round number), date, game result, betting result, and payout result for the last five games are displayed.</p>
+				</div>
+			</div>
+			<div class="section-item">
+				<img src="assets/images/des-4.png" alt="Info menu screen" />
+				<div class="section-text">
+					<h4>INFO MENU</h4>
+					<h5>1. PARTICULAR</h5>
+					<ul>
+						<li>Display recent performance statistics of the horses, including their finishing positions in previous races.</li>
+						<li>Shows the <strong>Fame Level</strong>, which indicates the horse's performance reputation or ranking.</li>
+						<li><strong>Record Trend</strong> highlights whether the horse's performance has been improving or declining.</li>
+						<li><strong>Performance Analysis</strong> provides insights into how the horse performed in recent races.</li>
+					</ul>
+					<h5>2. HORSE:</h5>
+					<ul>
+						<li>Lists each horse's <strong>age, sex, weight, variation, and weight handicap.</strong></li>
+						<li>Includes detailed race records, showing past race placements (1st, 2nd, 3rd).</li>
+					</ul>
+					<h5>3. RECORD:</h5>
+					<ul>
+						<li>Displays the <strong>Speed Index</strong> and <strong>Pace Setting</strong>, which indicate the horse's racing speed and strategic positioning.</li>
+						<li>Take Over shows how well the horse overtakes others during a race.</li>
+					</ul>
+					<h5>4. EZ SELECT:</h5>
+					<ul>
+						<li>Lists each horse's <strong>age, sex, weight variation, and weight handicap</strong></li>
+						<li>Includes detailed race records, showing past race placements (1st, 2nd, or 3rd)</li>
+					</ul>
+				</div>
+			</div>
+			<div class="section-item">
+				<img src="assets/images/des-5.png" alt="Help menu screen" />
+				<div class="section-text">
+					<h4>HELP MENU</h4>
+					<p>The HELP menu provides a comprehensive guide on how to enjoy the Royal GrandPrix Derby horse racing game. This section explains the fundamentals of the game, including how players place bets on horses as they compete on a racetrack. The objective is to predict the race outcome and win based on the betting odds.</p>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+	<!-- modal B -->
+	<div id="modal-project-b" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-b-title" tabindex="-1" hidden>
+		<div class="modal-overlay" data-modal-close></div>
+		<div class="modal-dialog" role="document">
+			<button class="modal-close" aria-label="Close project B" data-modal-close>×</button>
+			<h3 id="modal-project-b-title">Project B — Mobile app</h3>
+			<p class="muted">Cross-platform mobile application for seamless user sessions and live events.</p>
+			<div class="grid grid-2">
+				<article class="card">
+					<img src="assets/images/project-b-1.jpg" alt="Mobile lobby — Project B" style="width:100%; height:auto; border-radius:8px;" />
+				</article>
+				<article class="card">
+					<img src="assets/images/project-b-2.jpg" alt="Live match screen — Project B" style="width:100%; height:auto; border-radius:8px;" />
+				</article>
+			</div>
+			<p>The mobile app focuses on low-latency gameplay, secure authentication and an engaging UI. We implemented adaptive bitrate streaming for live events and integrated push notifications for match updates.</p>
+		</div>
+	</div>
+
+	<!-- modal C -->
+	<div id="modal-project-c" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-c-title" tabindex="-1" hidden>
+		<div class="modal-overlay" data-modal-close></div>
+		<div class="modal-dialog" role="document">
+			<button class="modal-close" aria-label="Close project C" data-modal-close>×</button>
+			<h3 id="modal-project-c-title">Project C — API & integrations</h3>
+			<p class="muted">Secure, extensible APIs for payments, reporting and third-party integrations.</p>
+			<div class="grid grid-2">
+				<article class="card">
+					<img src="assets/images/project-c-1.jpg" alt="API dashboard — Project C" style="width:100%; height:auto; border-radius:8px;" />
+				</article>
+				<article class="card">
+					<img src="assets/images/project-c-2.jpg" alt="Webhook flows — Project C" style="width:100%; height:auto; border-radius:8px;" />
+				</article>
+			</div>
+			<p>We designed a RESTful API surface with versioning, role-based access, rate limiting and observability. Integrations included payment gateways, analytics providers and partner platforms.</p>
+		</div>
+	</div>
+
+	<script src="js/main.js"></script>
+</body>
+</html>
